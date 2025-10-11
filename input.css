@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+  .site-wrapper { @apply max-w-6xl mx-auto px-4; }
+
+
+  .hero-card     { @apply relative rounded-3xl overflow-hidden shadow-2xl h-72 md:h-96; }
+  .hero-img      { @apply w-full h-full object-cover; }
+  .hero-overlay  { @apply absolute inset-0 bg-gradient-to-t from-black/60 to-transparent; }
+  .hero-caption  { @apply absolute left-6 bottom-6 text-white; }
+
+
+  .places-panel   { @apply bg-white rounded-2xl shadow-2xl p-6; }
+  .places-heading { @apply text-center font-serif text-xl md:text-2xl font-semibold mb-6; }
+  .places-grid    { @apply grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6; }
+
+  .place-card     { @apply group relative rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 aspect-square cursor-pointer hover:scale-105; }
+  .place-img      { @apply w-full h-full object-cover transition-transform duration-300 group-hover:scale-110; }
+  .place-overlay  { @apply absolute inset-0 bg-gradient-to-t from-black/40 to-transparent; }
+  .place-caption  { @apply absolute left-4 bottom-4 text-white; }
+}

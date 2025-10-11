@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Tailwind</title>
-  <link rel="stylesheet" href="/src/output.css" />
+  <link rel="stylesheet" href="src/output.css" />
 </head>
 <body class="bg-gray-50 text-gray-900">
+
+
 
   <div class="bg-amber-50 sd:mx-10 md:mx-20 md:bg-amber-100 lg:mx-40 lg:bg-amber-100 xl:mx-60 2xl:mx-96 my-10 p-8 rounded-2xl shadow-2xl">
     <h1 class="text-center font-serif sd:text-3xl md:text-4xl md:text-black lg:text-5xl lg:text-amber-500 xl:text-6xl xl:text-amber-500 2xl:text-7xl font-extrabold">
@@ -21,6 +23,7 @@
   </div>
 
 
+
   <section class="bg-amber-50 sd:mx-10 md:mx-5 md:bg-amber-50 lg:mx-10 lg:bg-amber-50 xl:mx-40 2xl:mx-10 my-10 p-8 rounded-3xl shadow-2xl">
     <h1 class="m-1 text-center font-serif font-bold md:text-3xl md:text-black lg:text-4xl lg:text-red-600 xl:text-5xl 2xl:text-6xl">
       THE NOTEBOOK
@@ -32,79 +35,98 @@
       - I'll be seeing you. Noah
     </h4>
   </section>
-  <div
-    class="bg-[url('noah.jpg')] bg-cover bg-center h-80 rounded-4xl shadow-2xl
-           transition-filter duration-500 ease-in-out
-           mx-10 my-10"
-    role="img" aria-label="Noah from The Notebook"
-  ></div>
 
-  <section class="container mx-auto bg-white rounded-2xl shadow-2xl p-8 my-10">
-  <h1 class="font-large text- mb-3 text-center text-xl font-serif">Places I want to visit</h1>
 
-  <!-- updated grid: each card is relative, has hover scale + shadow and image transition -->
-  <div class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/japan.jpg" alt="Japan" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
+  <section class="site-wrapper mb-10">
+    <div class="hero-card">
+      <img src="noah.jpg" alt="Noah from The Notebook" class="hero-img" />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-caption">
+        <h3 class="text-2xl font-bold">Noah</h3>
+        <p class="text-sm">From The Notebook</p>
+      </div>
     </div>
+  </section>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/manila.jpg" alt="New York" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/batangas.jpg" alt="Hawaii" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+  <section class="site-wrapper places-panel my-10">
+    <h1 class="places-heading">Places I want to visit</h1>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/batanes.jpg" alt="Batanes" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+    <div class="places-grid">
+      <div class="place-card">
+        <img src="src/japan.jpg" alt="Japan" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Japan</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/4.jpg" alt="Singapore" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/manila.jpg" alt="Manila" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Manila</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/1.jpg" alt="Paris" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/batangas.jpg" alt="Batangas" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Batangas</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/5.jpg" alt="USA" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/batanes.jpg" alt="Batanes" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Batanes</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/0.jpg" alt="Yosemite" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/4.jpg" alt="Singapore" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Singapore</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/7.jpg" alt="Greek" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/1.jpg" alt="Paris" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Paris</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/8.jpg" alt="Switzerland" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/5.jpg" alt="USA" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">USA</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/bataan.jpg" alt="Museum" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
-    </div>
+      <div class="place-card">
+        <img src="src/0.jpg" alt="Yosemite" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Yosemite</h5></div>
+      </div>
 
-    <div class="relative bg-gray-200 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300 group cursor-pointer aspect-square">
-      <img src="src/88.jpeg" alt="Taj Mahal" class="object-cover w-full h-full rounded-lg transition-transform duration-300 group-hover:scale-110" />
-      <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
+      <div class="place-card">
+        <img src="src/7.jpg" alt="Greek" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Greek</h5></div>
+      </div>
+
+      <div class="place-card">
+        <img src="src/8.jpg" alt="Switzerland" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Switzerland</h5></div>
+      </div>
+
+      <div class="place-card">
+        <img src="src/bataan.jpg" alt="Museum" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Museum</h5></div>
+      </div>
+
+      <div class="place-card">
+        <img src="src/88.jpeg" alt="Taj Mahal" class="place-img" />
+        <div class="place-overlay" aria-hidden="true"></div>
+        <div class="place-caption"><h5 class="font-bold">Taj Mahal</h5></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
 
 </body>
 </html>
